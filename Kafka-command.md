@@ -19,8 +19,9 @@ $ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1
 --partitions 1 --topic newTopic
 ```
 
-*주요 option*
-| optino | description |
+**주요 option**
+
+| option | description |
 | --- | --- |
 | --zookeeper | zookeeper info (`localhost:2181`) | 
 | --replication-factor | replication factor (`1`) | 
