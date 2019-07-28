@@ -29,7 +29,7 @@ $ ./bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor
 
 **topic 정보 출력**
 ```docker
-$ ./bin/kafka-topics.sh --zookeeper localhost:2181 --topic bae-topic —describe
+$ ./bin/kafka-topics.sh --zookeeper localhost:2181 --topic bae-topic --describe
 ```
 
 ## add producer
