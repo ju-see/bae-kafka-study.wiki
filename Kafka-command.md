@@ -15,7 +15,7 @@ $ docker-compose -f docker-compose-single-broker.yml up
 
 ## make topic
 ```docker
-$ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic bae-topic
+$ ./bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic bae-topic
 ```
 
 **주요 option**
@@ -29,15 +29,15 @@ $ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1
 
 **topic 정보 출력**
 ```docker
-$ bin/kafka-topics.sh --zookeeper localhost:2181 --topic bae-topic —describe
+$ ./bin/kafka-topics.sh --zookeeper localhost:2181 --topic bae-topic —describe
 ```
 
 ## add producer
 ```docker
-$ bin/kafka-console-producer.sh --broker-list localhost:2181 --topic bae-topic
+$ ./bin/kafka-console-producer.sh --broker-list localhost:2181 --topic bae-topic
 ```
 
 ## add consumer
 ```docker
-$ bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic bae-topic --from-beginning
+$ ./bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic bae-topic --from-beginning
 ```
