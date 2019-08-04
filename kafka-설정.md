@@ -3,6 +3,8 @@
 $ vi <kafka folder>/config/server.properties
 ```
 
+[producer 설정 - 공식문서](http://kafka.apache.org/documentation.html#producerconfigs)
+
 # 토픽 관련 설정
 **토픽 자동 생성 끄기**
 ```
