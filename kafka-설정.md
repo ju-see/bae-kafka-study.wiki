@@ -6,6 +6,7 @@ $ vi <kafka folder>/config/server.properties
 # 토픽 관련 설정
 **토픽 자동 생성 끄기**
 ```
+# kafka
 auto.create.topics.enable = false
 
 # wurstmeister/kafka
