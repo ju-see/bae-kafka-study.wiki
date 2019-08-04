@@ -12,3 +12,7 @@ auto.create.topics.enable = false
 ```
 delete.topic.enable = true
 ```
+
+```
+$ ./bin/kafka-topics.sh --delete --zookeeper localhost:2181 --topic <topic 이름>
+```
